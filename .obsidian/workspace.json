@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "bab55b14cf803f7f",
+    "type": "split",
+    "children": [
+      {
+        "id": "6ee21a35555b5e0b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "284577182f2cfdb6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "summary.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "summary"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "11957118b98715b3",
+    "type": "split",
+    "children": [
+      {
+        "id": "df96694928e6f043",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8e4f737e67030bd7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "279ce9e5e68a532c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "trap",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "84fb2f3a60e369a4",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "e42be94eda87adfe",
+    "type": "split",
+    "children": [
+      {
+        "id": "fc63d3369d9a5013",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0a68e398a7a9e98a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "priority.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for priority"
+            }
+          },
+          {
+            "id": "32d5a4184542e59b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "priority.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from priority"
+            }
+          },
+          {
+            "id": "cf81f61fb618ac9e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b4562ac8b9ca46ac",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "aa038520527290da",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "priority.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of priority"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "284577182f2cfdb6",
+  "lastOpenFiles": [
+    "priority.md",
+    "Google Interview LeetCode Index.md",
+    "lc/Welcome.md",
+    "summary.md",
+    "Welcome.md",
+    "2026-05-27.md",
+    "graph_dfs_bfs/0133-clone-graph.md",
+    "graph_dfs_bfs/0200-number-of-islands.md",
+    "graph_dfs_bfs/0827-making-a-large-island.md",
+    "graph_dfs_bfs/graph-dfs-bfs-overview.md",
+    "graph_dfs_bfs/0695-max-area-of-island.md",
+    "intervals/0253-meeting-rooms-ii.md",
+    "intervals/intervals-overview.md",
+    "intervals/0056-merge-intervals.md",
+    "heap_priority_queue/0347-top-k-frequent-elements.md",
+    "heap_priority_queue/0295-find-median-from-data-stream.md",
+    "heap_priority_queue/0215-kth-largest-element-in-an-array.md",
+    "bfj/min_heap_nlogn_explanation.md",
+    "bfj/leetcode_1293_shortest_path_obstacles_elimination.md",
+    "bfj/DFS_and_BFS_Obsidian.md",
+    "bfj/leetcode_17_letter_combinations.md",
+    "bfj/0042-trapping-rain-water 1.md",
+    "two_pointers/0042-trapping-rain-water.md",
+    "bfj/0015-3Sum.md",
+    "bfj/spiral_matrix_solution.md",
+    "bfj/0208-implement-trie-prefix-tree 1.md",
+    "bfj/multiheadattention",
+    "bfj/parklotfindpark_dfs_bfs",
+    "bfj",
+    "untitled folder",
+    "parklotfindpark_dfs_bfs",
+    "multiheadattention"
+  ]
+}
